@@ -5,6 +5,8 @@ Welcome to the pyautotest wiki!
 
 python -m pip install -U pyautogui
 
+WIN + R : cmd
+
 cd python28
 
 python auto.py
